@@ -1,5 +1,9 @@
 # PolyCup releases
 
+## 0.7.5 - 2026-12-14
+
+- Click or tap the blurred background to close a player profile and return to the previous screen.
+
 ## 0.7.4 - 2026-12-14
 
 - Season 2 is live! Season 1 standings and badges are in. Play five placement matches to get your new rank.
