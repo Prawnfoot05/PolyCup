@@ -1,5 +1,13 @@
 # PolyCup releases
 
+## 0.7.4 - 2026-12-14
+
+- Season 2 is live! Season 1 standings and badges are in. Play five placement matches to get your new rank.
+- Silver starts at 5,000, Platinum at 13,000, Diamond at 16,000 and Master at 19,000. The top 10 Masters earn Grandmaster. Season 1 badges also use the corrected Silver cutoff.
+- Finish the race and the portion of a rating loss beyond 250 points is halved. DNFs and departures are unchanged.
+- After placements, win streaks give +10% on win 3, +15% on win 4 and +20% from win 5 onward. The total gain is still capped at 750.
+- Everywhere at Once now unlocks permanently for finishing the entire ranked pool in any one season. Past completions count. Select the locked title to see which tracks you still need.
+
 ## 0.7.3 - 2026-11-19
 
 - The Hall of Fame has an Overall view and a season selector. The current season updates while you browse.
